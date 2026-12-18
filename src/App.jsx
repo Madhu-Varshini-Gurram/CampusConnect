@@ -12,7 +12,7 @@ import Profile from "./pages/Profile";
 import DashboardLayout from "./pages/DashboardLayout";
 
 import ProtectedRoute from "./components/ProtectedRoute";
-
+import PageNotFound from "./pages/PageNotFound";
 function App() {
   return (
     <>
@@ -31,6 +31,7 @@ function App() {
               <Route path="/profile" element={<Profile />} />
             </Route>
           </Route>
+          <Route path="*" element={<PageNotFound />} />
         </Routes>
       </BrowserRouter>
     </>
