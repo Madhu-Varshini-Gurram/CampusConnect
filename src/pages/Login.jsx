@@ -4,6 +4,7 @@ import "../Login.css";
 import { useNavigate } from "react-router-dom";
 import { useDispatch } from "react-redux";
 import { loginUser } from "../redux/store.jsx";
+import { Link } from "react-router-dom";
 function Login() {
   let nav = useNavigate();
   const dispatch = useDispatch();
@@ -316,6 +317,10 @@ function Login() {
                     Register here
                   </span>
                 </p>
+
+                <div className="back-home">
+                  <Link to="/">← Back to Home</Link>
+                </div>
               </form>
             </div>
           </>

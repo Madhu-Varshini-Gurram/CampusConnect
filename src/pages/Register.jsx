@@ -2,7 +2,7 @@ import { useState } from "react";
 import loginImg from "../assets/images/login_img.png";
 import "../Login.css";
 import { useNavigate } from "react-router-dom";
-
+import { Link } from "react-router-dom";
 function Register() {
   let [user, setUser] = useState({
     name: "",
@@ -164,6 +164,10 @@ function Register() {
                 Login
               </span>
             </p>
+
+            <div className="back-home">
+              <Link to="/">← Back to Home</Link>
+            </div>
           </form>
         </div>
       </div>
