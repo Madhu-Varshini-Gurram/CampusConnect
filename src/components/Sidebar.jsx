@@ -73,6 +73,18 @@ function Sidebar() {
             </li>
             <li>
               <NavLink
+                to="/my-registrations"
+                onClick={() => setIsOpen(false)}
+                className={({ isActive }) =>
+                  isActive ? "sidebar-link active" : "sidebar-link"
+                }
+              >
+                <i className="fa-solid fa-calendar-check"></i>
+                <span>My Registrations</span>
+              </NavLink>
+            </li>
+            <li>
+              <NavLink
                 to="/notices"
                 onClick={() => setIsOpen(false)}
                 className={({ isActive }) =>

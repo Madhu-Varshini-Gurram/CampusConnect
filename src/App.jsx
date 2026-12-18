@@ -13,6 +13,7 @@ import DashboardLayout from "./pages/DashboardLayout";
 
 import ProtectedRoute from "./components/ProtectedRoute";
 import PageNotFound from "./pages/PageNotFound";
+import MyRegistrations from "./pages/MyRegistrations";
 function App() {
   return (
     <>
@@ -26,6 +27,7 @@ function App() {
             <Route element={<DashboardLayout />}>
               <Route path="/dashboard" element={<Dashboard />} />
               <Route path="/events" element={<Events />} />
+              <Route path="my-registrations" element={<MyRegistrations />} />
               <Route path="/notices" element={<Notices />} />
               <Route path="/tasks" element={<Tasks />} />
               <Route path="/profile" element={<Profile />} />
