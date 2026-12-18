@@ -1,0 +1,38 @@
+.notice-card {
+  background-color: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+  border: 1px solid #eee;
+  transition: transform 0.2s ease;
+}
+
+.notice-card:hover {
+  transform: translateY(-3px);
+}
+
+.notice-icon {
+  width: 45px;
+  height: 45px;
+  min-width: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.notice-badge {
+  background-color: #f0e8ff;
+  color: rgb(84, 14, 154);
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+@media (max-width: 576px) {
+  .notice-search {
+    width: 100% !important;
+  }
+}

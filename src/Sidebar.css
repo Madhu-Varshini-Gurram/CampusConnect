@@ -1,0 +1,147 @@
+.sidebar {
+  width: 400px;
+  min-height: 100vh;
+  background-color: #29275f;
+  color: white;
+  padding-top: 25px;
+  border-radius: 0px 10px 10px 0px;
+}
+
+.heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.heading i {
+  font-size: 30px;
+  color: white;
+}
+
+.sidebar-menu {
+  margin: 0;
+  padding: 0;
+}
+
+.sidebar-menu ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-menu ul li {
+  margin-bottom: 10px;
+  padding: 0;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+
+  color: white;
+  padding: 18px 40px;
+  text-decoration: none;
+  font-size: 20px;
+  border-radius: 8px;
+}
+
+.sidebar-link:hover {
+  background-color: #49418f;
+  color: white;
+}
+
+.sidebar-link.active {
+  background-color: #6845cf;
+  color: white;
+}
+
+.sidebar-menu ul li i {
+  font-size: 20px;
+  width: 25px;
+  text-align: center;
+  margin-right: 20px;
+}
+
+.sidebar-menu ul li span {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+/* Mobile menu button */
+.menu-toggle {
+  display: none;
+}
+
+.sidebar-overlay {
+  display: none;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .sidebar {
+    width: 230px;
+  }
+
+  .heading h1 {
+    font-size: 22px;
+  }
+
+  .sidebar-link {
+    padding: 16px 20px;
+    font-size: 17px;
+  }
+
+  .sidebar-menu ul li span {
+    font-size: 17px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 270px;
+    height: 100vh;
+    z-index: 1050;
+    overflow-y: auto;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+    border-radius: 0;
+  }
+
+  .sidebar.show {
+    transform: translateX(0);
+  }
+
+  .menu-toggle {
+    display: block;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 1100;
+    background-color: #6845cf;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 13px;
+    font-size: 20px;
+  }
+
+  .menu-toggle.hide {
+    display: none;
+  }
+  .sidebar-overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1040;
+  }
+}
