@@ -1,7 +1,6 @@
-import React from "react";
 import Hero from "./Hero";
 import FeatureCards from "./FeatureCards";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
 import "../App.css";
 function Navbar() {
   let nav = useNavigate();
@@ -36,21 +35,21 @@ function Navbar() {
                   </a>
                 </li>
                 <li className="nav-item">
-                  <a className="nav-link" href="/login">
+                  <Link className="nav-link" to="/login">
                     Events
-                  </a>
+                  </Link>
                 </li>
 
                 <li className="nav-item">
-                  <a className="nav-link" href="/login">
+                  <Link className="nav-link" to="/login">
                     Notices
-                  </a>
+                  </Link>
                 </li>
 
                 <li className="nav-item">
-                  <a className="nav-link" href="/login">
+                  <Link className="nav-link" to="/login">
                     Tasks
-                  </a>
+                  </Link>
                 </li>
               </ul>
 

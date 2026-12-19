@@ -1,6 +1,4 @@
-/* =========================
-   MAIN BACKGROUND
-========================= */
+/*MAIN BACKGROUND */
 
 .parent {
   background-image: url("./assets/images/hero.png");
@@ -10,9 +8,7 @@
   min-height: 100vh;
 }
 
-/* =========================
-   NAVBAR
-========================= */
+/* NAVBAR */
 
 .navbar-container {
   width: 100%;
@@ -80,9 +76,7 @@
   color: rgb(84, 14, 154);
 }
 
-/* =========================
-   HERO SECTION
-========================= */
+/*  HERO SECTION */
 
 .hero-section {
   display: flex;
@@ -131,9 +125,7 @@
   background-color: #4e0d80;
 }
 
-/* =========================
-   FEATURE CARDS
-========================= */
+/*   FEATURE CARDS */
 
 .feature-cards {
   display: flex;
@@ -167,10 +159,9 @@
   box-shadow: 0 8px 20px rgba(50, 33, 66, 0.15);
 }
 
-/* =========================
-   TABLET RESPONSIVE
+/*  TABLET RESPONSIVE
    577px - 991px
-========================= */
+ */
 
 @media (min-width: 577px) and (max-width: 991px) {
   .parent {
@@ -212,10 +203,10 @@
   }
 }
 
-/* =========================
+/* 
    MOBILE RESPONSIVE
    576px and below
-========================= */
+ */
 
 @media (max-width: 576px) {
   .parent {
@@ -280,10 +271,10 @@
   }
 }
 
-/* =========================
+/* 
    VERY SMALL MOBILE
    380px and below
-========================= */
+ */
 
 @media (max-width: 380px) {
   .navbar-container a {

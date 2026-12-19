@@ -19,8 +19,7 @@ function Hero() {
         </p>
 
         <Link to="/login" className="get-started">
-          {" "}
-          Get Started{" "}
+          Get Started →
         </Link>
       </div>
     </div>

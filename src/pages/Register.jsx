@@ -114,6 +114,7 @@ function Register() {
                 placeholder="Enter your email"
                 autoComplete="email"
                 onChange={handleChange}
+                required
               />
             </div>
 

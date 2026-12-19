@@ -1,5 +1,3 @@
-import React from "react";
-
 function FeatureCards() {
   return (
     <div className="row mt-5 g-4 px-3 px-md-5 text-center">

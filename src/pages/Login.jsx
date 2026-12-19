@@ -18,16 +18,20 @@ function Login() {
 
   let { email, password } = user;
 
+  const [resetUser, setResetUser] = useState({
+    resetEmail: "",
+    newPassword: "",
+    confirmPassword: "",
+  });
+
+  let { resetEmail, newPassword, confirmPassword } = resetUser;
+
   const [message, setMessage] = useState({
     text: "",
     type: "",
   });
 
   const [showForgotPassword, setShowForgotPassword] = useState(false);
-
-  const [resetEmail, setResetEmail] = useState("");
-  const [newPassword, setNewPassword] = useState("");
-  const [confirmPassword, setConfirmPassword] = useState("");
 
   // Login input changes
   let handleChange = (e) => {
@@ -76,6 +80,16 @@ function Login() {
     }
   };
 
+  // reset input change
+  const handleResetChange = (e) => {
+    setResetUser({
+      ...resetUser,
+      [e.target.name]: e.target.value,
+    });
+
+    setMessage({ text: "", type: "" });
+  };
+
   // Forgot password functionality
   const handleForgotPassword = (e) => {
     e.preventDefault();
@@ -121,9 +135,11 @@ function Login() {
       type: "success",
     });
 
-    setResetEmail("");
-    setNewPassword("");
-    setConfirmPassword("");
+    setResetUser({
+      resetEmail: "",
+      newPassword: "",
+      confirmPassword: "",
+    });
 
     setShowForgotPassword(false);
   };
@@ -151,7 +167,6 @@ function Login() {
                 Enter your registered email and create a new password.
               </p>
             </div>
-
             <div className="login-form">
               <form onSubmit={handleForgotPassword}>
                 {message.text && (
@@ -173,8 +188,9 @@ function Login() {
                     type="email"
                     className="form-control"
                     placeholder="Enter registered email"
+                    name="resetEmail"
                     value={resetEmail}
-                    onChange={(e) => setResetEmail(e.target.value)}
+                    onChange={handleResetChange}
                     required
                   />
                 </div>
@@ -184,10 +200,11 @@ function Login() {
 
                   <input
                     type="password"
+                    name="newPassword"
+                    value={newPassword}
+                    onChange={handleResetChange}
                     className="form-control"
                     placeholder="Enter new password"
-                    value={newPassword}
-                    onChange={(e) => setNewPassword(e.target.value)}
                     required
                   />
                 </div>
@@ -197,10 +214,11 @@ function Login() {
 
                   <input
                     type="password"
+                    name="confirmPassword"
+                    value={confirmPassword}
+                    onChange={handleResetChange}
                     className="form-control"
                     placeholder="Confirm new password"
-                    value={confirmPassword}
-                    onChange={(e) => setConfirmPassword(e.target.value)}
                     required
                   />
                 </div>
