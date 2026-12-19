@@ -1,16 +1,105 @@
-# React + Vite
+# CampusConnect – College Student Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+CampusConnect is a responsive college student portal developed using React.js. It provides students with a centralized platform to manage academic tasks, explore college events, read notices, and manage event registrations.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[Visit CampusConnect](https://campusconnect-psi-seven.vercel.app/)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **User Authentication:** Student registration and login.
+- **Dashboard:** Overview of tasks, events, registrations, and notices.
+- **Task Management:** Add, edit, delete, and complete tasks with High, Medium, and Low priorities.
+- **Events:** Browse upcoming college events and register.
+- **My Registrations:** View registered events and withdraw from events.
+- **Notices:** View college announcements, search notices, and mark them as read.
+- **Profile Management:** View profile details and update profile photos.
+- **Protected Routes:** Restrict access to dashboard pages without login.
+- **Persistent Storage:** Store user data using browser localStorage.
+- **Responsive Design:** Accessible across desktop and mobile devices.
+- **Custom 404 Page:** Display a custom page for invalid routes.
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- JavaScript (ES6)
+- HTML5
+- CSS3
+- Bootstrap 5
+- Traditional Redux
+- React Router DOM
+- localStorage
+- Git and GitHub
+- Vercel
+
+## Installation and Setup
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Madhu-Varshini-Gurram/CampusConnect.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd CampusConnect
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## Project Structure
+
+```text
+CampusConnect/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── data/
+│   ├── pages/
+│   ├── redux/
+│   ├── App.jsx
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
+```
+
+## Data Storage
+
+This project uses browser localStorage to store user accounts, login information, tasks, event registrations, and read notices.
+
+**Note:** This is a frontend-only project. Authentication and localStorage are implemented for demonstration purposes and are not intended for production security or cross-device data synchronization.
+
+## Future Enhancements
+
+- Backend integration.
+- Database connectivity.
+- Secure authentication.
+- Real-time notifications.
+- Admin dashboard for managing events and notices.
+
+## Author
+
+**Madhu Varshini Gurram**
+
+- GitHub: [Madhu-Varshini-Gurram](https://github.com/Madhu-Varshini-Gurram)
+- LinkedIn: [Madhu Varshini Gurram](https://linkedin.com/in/madhu-varshini-gurram)
+
+---
+
+*Developed as a frontend project to simplify college student activities and communication.*
