@@ -14,22 +14,6 @@ function Events() {
   );
 
   const handleRegister = (eventId) => {
-    if (!loggedInUser) {
-      alert("Please login first!");
-      return;
-    }
-
-    const alreadyRegistered = registrations.some(
-      (registration) =>
-        registration.eventId === eventId &&
-        registration.userEmail === loggedInUser.email,
-    );
-
-    if (alreadyRegistered) {
-      alert("You have already registered for this event!");
-      return;
-    }
-
     const newRegistration = {
       eventId: eventId,
       userEmail: loggedInUser.email,
